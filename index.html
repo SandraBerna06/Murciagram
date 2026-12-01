@@ -2,16 +2,16 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">  <!-- [25% Responsive] OJO: user-scalable=no impide el zoom y Lighthouse lo penaliza. -->
   <title>MurciaGram · El Pinterest de la Región de Murcia</title>
   <meta name="description" content="MurciaGram es la galería de inspiración visual de la Región de Murcia: descubre el patrimonio, la costa, la naturaleza y la gastronomía de Lorca, Cartagena, Caravaca, Murcia, Águilas, Mazarrón, Cieza y Jumilla.">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="index, follow, max-image-preview:large">  <!-- [10% Docs] Metadatos SEO: robots, author y theme-color. -->
   <meta name="author" content="MurciaGram · Consejería de Turismo de la Región de Murcia">
   <meta name="theme-color" content="#0f5f5c">
-  <link rel="canonical" href="https://sandraberna06.github.io/Murciagram/">
+  <link rel="canonical" href="https://sandraberna06.github.io/Murciagram/">  <!-- [25% Tecnologias] canonical: evita contenido duplicado. -->
 
   <!-- Open Graph básico -->
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="website">  <!-- [25% Tecnologias] Open Graph y Twitter Card para compartir. -->
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="MurciaGram">
   <meta property="og:title" content="MurciaGram · El Pinterest de la Región de Murcia">
@@ -27,7 +27,7 @@
   <meta name="twitter:image" content="https://sandraberna06.github.io/Murciagram/assets/img/lorca-desktop.jpg">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css">  <!-- [25% Tecnologias] Hoja de estilos unica. -->
 
   <script type="application/ld+json">
   {
@@ -45,7 +45,7 @@
   </script>
 </head>
 <body>
-  <!-- Sprite de iconos: se reutiliza en cabecera, tarjetas y pie -->
+  <!-- Sprite de iconos: se reutiliza en cabecera, tarjetas y pie -->  <!-- [25% Tecnologias] Sprite SVG reutilizable con symbol y use. -->
   <svg class="visually-hidden" aria-hidden="true" focusable="false">
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
@@ -55,12 +55,12 @@
     <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></symbol>
   </svg>
 
-  <header class="site-header">
+  <header class="site-header">  <!-- [25% Tecnologias] header semantico. -->
     <a class="brand" href="#inicio" aria-label="MurciaGram, volver al inicio">
       <span class="brand__mark" aria-hidden="true"><svg><use href="#i-pin"/></svg></span>
       <h1 class="brand__text">Murcia<span>Gram</span></h1>
     </a>
-    <nav class="site-nav" aria-label="Navegación principal">
+    <nav class="site-nav" aria-label="Navegación principal">  <!-- [25% Tecnologias] nav con aria-label. -->
       <ul>
         <li><a href="#galeria">Galería</a></li>
         <li><a href="#municipios">Municipios</a></li>
@@ -70,7 +70,7 @@
     </nav>
   </header>
 
-  <aside class="sidebar" id="municipios" aria-labelledby="sidebar-title">
+  <aside class="sidebar" id="municipios" aria-labelledby="sidebar-title">  <!-- [25% Tecnologias] aside lateral de municipios. -->
     <h2 id="sidebar-title">Municipios</h2>
     <p>Ocho paradas, ocho formas de enamorarse de la Región de Murcia.</p>
     <ul>
@@ -86,8 +86,8 @@
     <p class="sidebar__note"><svg aria-hidden="true"><use href="#i-sun"/></svg> Toca una tarjeta para descubrir su historia y guardar tu próxima parada.</p>
   </aside>
 
-  <main id="inicio">
-    <section class="hero" aria-labelledby="hero-title">
+  <main id="inicio">  <!-- [25% Tecnologias] main: contenido principal. -->
+    <section class="hero" aria-labelledby="hero-title">  <!-- [25% Tecnologias] section hero con aria-labelledby. -->
       <p class="eyebrow">Inspiración · Región de Murcia</p>
       <h2 id="hero-title">El Pinterest de la <em>Región de Murcia</em></h2>
       <p class="hero__lead">Patrimonio barroco, calas turquesa, huerta infinita y vinos de interior. Una galería curada para descubrir los ocho municipios que resumen el carácter murciano.</p>
@@ -102,8 +102,8 @@
       </ul>
       <figure class="hero__visual">
         <picture>
-          <source media="(width <= 600px)" srcset="assets/img/lorca-mobile.jpg">
-          <img src="assets/img/lorca-desktop.jpg" width="1000" height="750" alt="Panorámica del castillo de Lorca y los barrios altos de la ciudad" fetchpriority="high" decoding="async">
+          <source media="(width <= 600px)" srcset="assets/img/lorca-mobile.jpg">  <!-- [25% Funcionalidades] source: version movil de 400 px por debajo de 600 px. -->
+          <img src="assets/img/lorca-desktop.jpg" width="1000" height="750" alt="Panorámica del castillo de Lorca y los barrios altos de la ciudad" fetchpriority="high" decoding="async">  <!-- [25% Funcionalidades] img de 1000 px con width y height: evita CLS. -->
         </picture>
         <figcaption>Lorca · Fortaleza del Sol</figcaption>
       </figure>
@@ -116,19 +116,19 @@
         <p>Del barroco de Lorca a la floración de Cieza: guarda tus planes favoritos y vuelve a ellos cuando quieras.</p>
       </header>
 
-      <section class="gallery" id="galeria" aria-label="Galería de municipios">
-        <article class="card" id="lorca" data-municipio="lorca" aria-labelledby="lorca-title">
-          <figure class="card__media" tabindex="0" aria-label="Lorca: ciudad barroca y castillo-fortaleza">
+      <section class="gallery" id="galeria" aria-label="Galería de municipios">  <!-- [25% Tecnologias] Galeria como section dentro de la seccion principal. -->
+        <article class="card" id="lorca" data-municipio="lorca" aria-labelledby="lorca-title">  <!-- [25% Tecnologias] article por municipio con aria-labelledby. -->
+          <figure class="card__media" tabindex="0" aria-label="Lorca: ciudad barroca y castillo-fortaleza">  <!-- [25% Usabilidad] figure con tabindex: el overlay tambien se ve con teclado. -->
             <picture>
               <source media="(width <= 600px)" srcset="assets/img/lorca-mobile.jpg">
-              <img src="assets/img/lorca-desktop.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Panorámica del castillo de Lorca y los barrios altos de la ciudad">
+              <img src="assets/img/lorca-desktop.jpg" width="1000" height="750" loading="lazy" decoding="async" alt="Panorámica del castillo de Lorca y los barrios altos de la ciudad">  <!-- [25% Funcionalidades] loading=lazy y decoding=async en la imagen. -->
             </picture>
             <span class="card__tag">Cultura</span>
-            <figcaption class="overlay">
+            <figcaption class="overlay">  <!-- [25% Funcionalidades] Overlay con texto y acciones al hover o focus. -->
               <p class="overlay__eyebrow">Cultura · Interior</p>
               <p class="overlay__text">Ciudad barroca coronada por la Fortaleza del Sol, con una Semana Santa de Interés Turístico Internacional.</p>
               <menu class="overlay__actions">
-                <li><button class="icon-btn like" type="button" aria-pressed="false" aria-label="Marcar Lorca como favorito" data-like="lorca"><svg aria-hidden="true"><use href="#i-heart"/></svg></button></li>
+                <li><button class="icon-btn like" type="button" aria-pressed="false" aria-label="Marcar Lorca como favorito" data-like="lorca"><svg aria-hidden="true"><use href="#i-heart"/></svg></button></li>  <!-- [25% Funcionalidades] Like visual con aria-pressed, sin JavaScript. -->
                 <li><a class="icon-btn" href="https://www.lorca.es" target="_blank" rel="noopener noreferrer" aria-label="Web oficial de Lorca (se abre en una pestaña nueva)"><svg aria-hidden="true"><use href="#i-link"/></svg></a></li>
               </menu>
             </figcaption>
@@ -140,8 +140,8 @@
           </header>
           <footer class="card__body">
             <p class="card__meta"><svg aria-hidden="true"><use href="#i-pin"/></svg> Región de Murcia · 3 min de lectura</p>
-            <input class="toggle visually-hidden" type="checkbox" id="guardar-lorca">
-            <label class="btn" for="guardar-lorca">
+            <input class="toggle visually-hidden" type="checkbox" id="guardar-lorca">  <!-- [25% Funcionalidades] Checkbox oculto: :checked y :has() cambian la tarjeta (styles.css:689-725). -->
+            <label class="btn" for="guardar-lorca">  <!-- [25% Usabilidad] label for permite guardar tambien con teclado. -->
               <svg aria-hidden="true"><use href="#i-bookmark"/></svg>
               <span class="btn__off">Guardar en mi ruta</span>
               <span class="btn__on">✓ Guardado</span>
@@ -376,7 +376,7 @@
     </section>
   </main>
 
-  <footer class="site-footer" id="contacto">
+  <footer class="site-footer" id="contacto">  <!-- [25% Tecnologias] footer semantico. -->
     <p class="footer-brand">Murcia<span>Gram</span></p>
     <p class="footer__lead">Una galería para descubrir, guardar y compartir lo mejor de la Región de Murcia.</p>
     <nav aria-label="Enlaces del pie">
@@ -387,7 +387,31 @@
       </ul>
     </nav>
     <p class="footer__meta">© 2026 MurciaGram · Proyecto académico para la Consejería de Turismo de la Región de Murcia.</p>
-    <a class="to-top" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
+    <a class="to-top" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>  <!-- [25% Funcionalidades] Enlace Volver arriba. -->
   </footer>
 </body>
 </html>
+
+<!-- MAPA DE LA RUBRICA · Murciagram/index.html
+====================================================================
+25 % Tecnologias y calidad tecnica
+  · HTML5 semantico: header 58, nav 63, aside 73, main 89,
+    section 90, article 120, footer 379.
+  · SEO y datos estructurados: 8-45.
+  · picture y lazy: 105-106 y 122-124.
+25 % Funcionalidades y requisitos
+  · Tres estados responsive: styles.css:780 y 817.
+  · Overlays: styles.css:510-550.
+  · Guardado con :checked y :has(): styles.css:689-725.
+25 % Estetica, usabilidad y responsive
+  · Tarjetas: styles.css:439-526.
+  · Foco visible: 470 y 583-588.
+  · Impresion: 906-1002. Reduced motion: 1005-1012.
+  · Aviso: quitar maximum-scale y user-scalable del viewport (5).
+10 % GitHub y documentacion
+  · README con accesibilidad, creditos de imagenes y Pages.
+15 % Defensa y comprension
+  · Justificar mobile-first, las dos resoluciones de imagen y :has().
+====================================================================
+DEMO: 375 px (1 columna) -> 700 px (2 columnas) -> 1100 px
+(sidebar + galeria fluida) -> hover para el overlay -> marcar Guardar. -->

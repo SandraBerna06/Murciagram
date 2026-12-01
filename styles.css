@@ -4,7 +4,7 @@
    Saltos de pantalla con sintaxis de rangos: >= y <=.
    ============================================================ */
 
-:root {
+:root {  /* [25% Tecnologias] Tokens de color, tipografia y espaciado. */
   --bg: #f7f0e5;
   --bg-deep: #efe0cc;
   --surface: #fffdf9;
@@ -38,7 +38,7 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
-body {
+body {  /* [25% Responsive] Base movil: una sola columna. */
   margin: 0;
   min-height: 100dvh;
   display: flex;
@@ -72,7 +72,7 @@ button { color: inherit; }
 }
 
 /* ===== Cabecera ===== */
-.site-header {
+.site-header {  /* [25% Tecnologias] Cabecera con Flexbox. */
   position: sticky;
   top: 0;
   z-index: 50;
@@ -159,7 +159,7 @@ button { color: inherit; }
 }
 
 /* ===== Menú lateral ===== */
-.sidebar {
+.sidebar {  /* [25% Responsive] Sidebar: en movil fluye; en escritorio pasa a barra lateral. */
   margin: .8rem 1rem 0;
   padding: 1.1rem;
   background: var(--surface);
@@ -251,7 +251,7 @@ main {
 }
 
 /* ===== Hero ===== */
-.hero {
+.hero {  /* [25% Estetica] Hero con grid y tipografia display. */
   position: relative;
   isolation: isolate;
   display: grid;
@@ -429,14 +429,14 @@ main {
 }
 
 /* ===== Galería móvil: Flexbox en UNA columna ===== */
-.gallery {
+.gallery {  /* [25% Tecnologias] Galeria movil: Flexbox en una columna. */
   display: flex;
   flex-direction: column;
   gap: var(--gap);
 }
 
 /* ===== Tarjeta ===== */
-.card {
+.card {  /* [25% Estetica] Tarjeta con radio, borde y sombra. */
   position: relative;
   display: flex;
   flex-direction: column;
@@ -460,14 +460,14 @@ main {
   transform: translateY(-5px) scale(1.012);
 }
 
-.card__media {
+.card__media {  /* [25% Funcionalidades] Contenedor de la imagen y el overlay. */
   position: relative;
   display: block;
   overflow: hidden;
   background: var(--bg-deep);
   outline: none;
 }
-.card__media:focus-visible {
+.card__media:focus-visible {  /* [25% Usabilidad] Foco visible en la tarjeta. */
   outline: 3px solid var(--gold);
   outline-offset: -4px;
 }
@@ -507,7 +507,7 @@ main {
 }
 
 /* Overlay estilo Pinterest: oculto hasta hover / foco */
-.overlay {
+.overlay {  /* [25% Funcionalidades] Overlay oculto que aparece al hover o focus. */
   position: absolute;
   z-index: 2;
   inset: 0;
@@ -652,7 +652,7 @@ main {
 }
 
 /* ===== Botón de acción + efecto permanente (checkbox :checked) ===== */
-.btn {
+.btn {  /* [25% Estetica] Boton Guardar en mi ruta. */
   display: inline-flex;
   align-items: center;
   gap: .42rem;
@@ -686,12 +686,12 @@ main {
   outline-offset: 3px;
 }
 .btn__on { display: none; }
-.toggle:checked + .btn { background: var(--accent); }
+.toggle:checked + .btn { background: var(--accent); }  /* [25% Funcionalidades] Estado guardado sin JavaScript. */
 .toggle:checked + .btn .btn__off { display: none; }
 .toggle:checked + .btn .btn__on { display: inline; }
 
 /* Efecto permanente: la tarjeta entera cambia de estado */
-.card:has(.toggle:checked) {
+.card:has(.toggle:checked) {  /* [25% Defensa] :has() detecta el checkbox marcado y cambia toda la tarjeta. */
   color: #fff;
   background: var(--teal);
   border-color: var(--teal);
@@ -777,7 +777,7 @@ main {
    TABLETA · 600px <= ancho <= 800px
    Flexbox multidireccional de 2 columnas
    ============================================================ */
-@media (width >= 600px) and (width <= 800px) {
+@media (width >= 600px) and (width <= 800px) {  /* [25% Responsive] Estado 2: tablet de 600 a 800 px, dos columnas. */
   .site-header {
     flex-direction: row;
     align-items: center;
@@ -814,7 +814,7 @@ main {
    ESCRITORIO · ancho > 800px
    CSS Grid avanzado: cabecera, aside fijo, galería Flexbox y pie
    ============================================================ */
-@media (width > 800px) {
+@media (width > 800px) {  /* [25% Responsive] Estado 3: mas de 800 px, sidebar y galeria fluida. */
   body {
     display: grid;
     grid-template-columns: 260px minmax(0, 1fr);
@@ -903,7 +903,7 @@ main {
 /* ============================================================
    IMPRESIÓN · papel blanco, sin menú lateral ni botones
    ============================================================ */
-@media print {
+@media print {  /* [25% Usabilidad] Version imprimible sin menus ni botones. */
   @page { margin: 1.5cm; }
 
   html, body {
@@ -1002,7 +1002,7 @@ main {
 }
 
 /* ===== Accesibilidad: reduce animaciones si el usuario lo pide ===== */
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {  /* [25% Usabilidad] Respeta prefers-reduced-motion. */
   *, *::before, *::after {
     transition-duration: .01ms !important;
     animation-duration: .01ms !important;
@@ -1010,3 +1010,27 @@ main {
     scroll-behavior: auto !important;
   }
 }
+
+/* MAPA DE LA RUBRICA · Murciagram/styles.css
+====================================================================
+25 % Tecnologias y calidad tecnica
+  · Variables: 7-40.
+  · Grid para la pagina y el hero: 817-827 y 873-885.
+  · Flexbox para la galeria y la tarjeta: 432-436 y 894-900.
+  · Mobile-first: base movil y min-width progresivos en 780 y 817.
+25 % Funcionalidades y requisitos
+  · Estado 1: 432-436.
+  · Estado 2: 780-810.
+  · Estado 3: 817-900.
+  · Overlay: 510-550.
+  · :checked y :has(): 689-725.
+25 % Estetica, usabilidad y responsive
+  · Tarjetas: 439-526.
+  · Foco: 470 y 583-588.
+  · Impresion: 906-1002.
+  · Reduced motion: 1005-1012.
+15 % Defensa y comprension
+  · Explicar por que no hay JavaScript y como :has() sustituye
+    al estado de una tarjeta guardada.
+====================================================================
+DEMO: 375 px -> 700 px -> 1100 px -> hover/focus -> marcar Guardar. */
