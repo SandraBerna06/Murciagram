@@ -21,7 +21,7 @@ Una galería visual, libre y sencilla, para conocer ocho lugares de la Región d
 
 MurciaGram es una **galería de inspiración visual** inspirada en Pinterest. Reúne en una sola página ocho municipios de la Región de Murcia y muestra, para cada uno, una fotografía, una descripción breve y un enlace a su web oficial.
 
-Nació como un **proyecto académico de HTML5 y CSS3**, pero está pensado para que cualquiera pueda consultarlo: turistas, estudiantes, vecinos o curiosos que quieran hacerse una idea rápida de lo que ofrece la región.  <!-- [10% Docs] Proyecto academico de HTML5 y CSS3. -->
+Nació como un **proyecto académico de HTML5 y CSS3**, pero está pensado para que cualquiera pueda consultarlo: turistas, estudiantes, vecinos o curiosos que quieran hacerse una idea rápida de lo que ofrece la región.  <!-- [Docs] Proyecto academico de HTML5 y CSS3. -->
 
 No hay cuentas, no hay anuncios y no se recogen datos. Es una web estática: solo HTML y CSS.
 
@@ -35,7 +35,7 @@ No hay cuentas, no hay anuncios y no se recogen datos. Es una web estática: sol
 - **Consultar desde cualquier dispositivo:** móvil, tablet u ordenador, con un diseño que se adapta.
 - **Imprimir la página** y llevarte una versión limpia en papel, sin menús ni botones.
 
-> Los botones de *me gusta* y de guardar son **visuales**: funcionan con CSS, sin JavaScript, y no se guardan al cerrar la página. La idea es que sirvan de base para una futura versión interactiva.  <!-- [25% Defensa] Los likes y el guardado son visuales y no persisten. -->
+> Los botones de *me gusta* y de guardar son **visuales**: funcionan con CSS, sin JavaScript, y no se guardan al cerrar la página. La idea es que sirvan de base para una futura versión interactiva.  <!-- [Defensa] Los likes y el guardado son visuales y no persisten. -->
 
 ---
 
@@ -73,7 +73,7 @@ También puedes recorrer toda la página **solo con el teclado**: la tecla `Tab`
 
 ---
 
-## Accesibilidad  <!-- [25% Usabilidad] Seccion de accesibilidad. -->
+## Accesibilidad  <!-- [Usabilidad] Seccion de accesibilidad. -->
 
 El proyecto cuida detalles que facilitan el uso a todo el mundo:
 
@@ -83,7 +83,7 @@ El proyecto cuida detalles que facilitan el uso a todo el mundo:
 - Respeto por la opción del sistema **“reducir movimiento”**.
 - Versión de impresión sin elementos decorativos.
 
-> El zoom del navegador está desactivado porque así lo pedía el enunciado académico. En una web real se recomendaría permitirlo.  <!-- [25% Responsive] El zoom desactivado se justifica por el enunciado. -->
+> El zoom del navegador está desactivado porque así lo pedía el enunciado académico. En una web real se recomendaría permitirlo.  <!-- [Responsive] El zoom desactivado se justifica por el enunciado. -->
 
 ---
 
@@ -91,12 +91,12 @@ El proyecto cuida detalles que facilitan el uso a todo el mundo:
 
 MurciaGram se ha construido sin frameworks y sin JavaScript de interacción, con estos ingredientes:
 
-- **HTML5 semántico**: `header`, `nav`, `main`, `aside`, `footer`, `article`, `figure` y `figcaption`, sin `div` de maquetación.  <!-- [25% Tecnologias] HTML5 semantico sin div de maquetacion. -->
-- **CSS3 moderno**: Flexbox, CSS Grid, variables, `:has()`, `:checked`, transiciones con `cubic-bezier` y media queries con sintaxis de rangos.  <!-- [25% Tecnologias] CSS moderno: Grid, Flexbox, :has(), :checked y rangos. -->
-- **Diseño mobile-first**: la versión móvil es la base; tablet y escritorio se añaden con mejoras progresivas.  <!-- [25% Responsive] Mobile-first explicito. -->
-- **Imágenes responsive** con `<picture>`, versiones de 400 px y 1000 px, y carga diferida.  <!-- [25% Funcionalidades] picture, dos resoluciones y lazy. -->
+- **HTML5 semántico**: `header`, `nav`, `main`, `aside`, `footer`, `article`, `figure` y `figcaption`, sin `div` de maquetación.  <!-- [Tecnologias] HTML5 semantico sin div de maquetacion. -->
+- **CSS3 moderno**: Flexbox, CSS Grid, variables, `:has()`, `:checked`, transiciones con `cubic-bezier` y media queries con sintaxis de rangos.  <!-- [Tecnologias] CSS moderno: Grid, Flexbox, :has(), :checked y rangos. -->
+- **Diseño mobile-first**: la versión móvil es la base; tablet y escritorio se añaden con mejoras progresivas.  <!-- [Responsive] Mobile-first explicito. -->
+- **Imágenes responsive** con `<picture>`, versiones de 400 px y 1000 px, y carga diferida.  <!-- [Funcionalidades] picture, dos resoluciones y lazy. -->
 - **Estilos de impresión** para obtener una página limpia en papel.
-- **ImageMagick** para recortar y optimizar las fotografías; la tarea automatizada de VS Code está en el repositorio [MurciaGram2](https://github.com/SandraBerna06/MurciaGram2).  <!-- [10% Docs] Las imagenes ya estan optimizadas; la tarea vive en MurciaGram2. -->
+- **ImageMagick** para recortar y optimizar las fotografías; la tarea automatizada de VS Code está en el repositorio [MurciaGram2](https://github.com/SandraBerna06/MurciaGram2).  <!-- [Docs] Las imagenes ya estan optimizadas; la tarea vive en MurciaGram2. -->
 
 Si te interesa el detalle técnico —estructura del CSS, breakpoints, flujo de imágenes o despliegue— consulta la sección de técnicas de este README y la **[MEMORIA.md](https://github.com/SandraBerna06/MurciaGram2/blob/main/MEMORIA.md)** del repositorio MurciaGram2.
 
@@ -154,16 +154,16 @@ npx serve .
 
 <!-- MAPA DE LA RUBRICA · Murciagram/README.md
 ====================================================================
-10 % GitHub y documentacion
+GitHub y documentacion
   · Este README documenta el proyecto, los ocho municipios, la
     navegacion, la accesibilidad, las tecnicas y los creditos.
   · Aviso: la linea 99 promete una tarea de ImageMagick que no esta
     en este repositorio. Corrigela o copia scripts/ y .vscode/.
-25 % Responsive
+Responsive
   · La tabla 59-63 resume los tres estados.
   · La linea 86 justifica el zoom desactivado por el enunciado.
-25 % Funcionalidades
+Funcionalidades
   · picture y lazy en 97.
   · Estados visuales sin JavaScript en 38 y 95.
-15 % Defensa y comprension
+Defensa y comprension
   · Usar la tabla de dispositivos como guion de la demo. -->
