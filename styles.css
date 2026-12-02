@@ -1010,27 +1010,5 @@ main {
     scroll-behavior: auto !important;
   }
 }
-
-/* MAPA DE LA RUBRICA · Murciagram/styles.css
-====================================================================
-Tecnologias y calidad tecnica
-  · Variables: 7-40.
-  · Grid para la pagina y el hero: 817-827 y 873-885.
-  · Flexbox para la galeria y la tarjeta: 432-436 y 894-900.
-  · Mobile-first: base movil y min-width progresivos en 780 y 817.
-Funcionalidades y requisitos
-  · Estado 1: 432-436.
-  · Estado 2: 780-810.
-  · Estado 3: 817-900.
-  · Overlay: 510-550.
-  · :checked y :has(): 689-725.
-Estetica, usabilidad y responsive
-  · Tarjetas: 439-526.
-  · Foco: 470 y 583-588.
-  · Impresion: 906-1002.
-  · Reduced motion: 1005-1012.
-Defensa y comprension
-  · Explicar por que no hay JavaScript y como :has() sustituye
-    al estado de una tarjeta guardada.
 ====================================================================
 DEMO: 375 px -> 700 px -> 1100 px -> hover/focus -> marcar Guardar. */
